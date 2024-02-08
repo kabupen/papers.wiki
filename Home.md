@@ -10,3 +10,4 @@ Welcome to the papers wiki!
 - スコアマッチングとは？
 - cross-attention （Transformerの元論文）
 - perceptual loss
+- perceptual compression model？（Diffusion models beat gans on image synthesis.）
