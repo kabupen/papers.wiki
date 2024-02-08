@@ -6,3 +6,7 @@ Welcome to the papers wiki!
 - メトリクス
   - Inception Score
   - FID
+- VAE
+- スコアマッチングとは？
+- cross-attention （Transformerの元論文）
+- perceptual loss
